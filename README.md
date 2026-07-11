@@ -74,7 +74,7 @@ Bilgi teknolojileri ve dijital dönüşüm alanında kariyer inşa ediyorum. Far
 |---|---|---|---|
 | **[greenmirror](https://github.com/semanurcevirme/greenmirror)** | Kozmetik markaları için sürdürülebilirlik karar destek sistemi. 20 marka, 4 ağırlıklı kriter, 6 grafik. UI wireframe'den prototipe kadar uçtan uca kendi Figma tasarımım | PHP · MySQL · Chart.js · Figma (UX/UI) | — |
 | **[vericos](https://github.com/semanurcevirme/vericos)** | Kişisel portfolyo sitesi. Arayüz tasarımı ve kodlaması baştan sona bana ait | HTML · CSS · JavaScript · Figma (UX/UI) | [Ziyaret Et](https://vericos.netlify.app/) |
-| **[cosmetics-market-analysis](https://github.com/semanurcevirme/cosmetics-market-analysis)** | İnteraktif ürün performans dashboard'u | Python · Streamlit · Pandas | — |
+| **[cosmetics-market-analysis](https://github.com/semanurcevirme/cosmetics-market-analysis)** | İnteraktif ürün performans dashboard'u | Python · Streamlit · Pandas | [Ziyaret Et](https://cosmetics-market-analysis-j6rrlomueftpyvs7lgtb4z.streamlit.app) |
 | **[hospital-management-system](https://github.com/semanurcevirme/hospital-management-system)** | Rol bazlı yetkilendirmeli hastane bilgi yönetim sistemi | Python · SQLite | — |
 | **[machine-learning-case-studies](https://github.com/semanurcevirme/machine-learning-case-studies)** | Regresyon, kümeleme ve sınıflandırma üzerine 6 vaka çalışması | Python · Scikit-learn | — |
 
