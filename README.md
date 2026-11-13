@@ -84,7 +84,7 @@ Bilgi teknolojileri ve dijital dönüşüm alanında kariyer inşa ediyorum. Far
 ## 🎓 Eğitim
 
 **Ankara Medipol Üniversitesi** — Yönetim Bilişim Sistemleri (Lisans)
-2022 – 2026 · GANO: 3.20 · Mezuniyet: Temmuz 2026
+2022 – 2026 · GANO: 3.14 · Mezuniyet: Temmuz 2026
 
 ---
 
