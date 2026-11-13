@@ -72,7 +72,7 @@ Bilgi teknolojileri ve dijital dönüşüm alanında kariyer inşa ediyorum. Far
 
 | Proje | Açıklama | Teknolojiler | Canlı |
 |---|---|---|---|
-| **PROMEX Turizm Organizasyon** | Toplantı, kongre ve etkinlik (DMC) firması için sıfırdan tasarladığım ve kodladığım iki dilli (TR/EN) kurumsal web sitesi. Hizmet sayfaları, kaydırmaya duyarlı animasyonlar, mobil uyumlu arayüz, SSS ve teklif formu. Form, SMTP üzerinden e-posta gönderen PHP ile çalışıyor; yayına alma, DNS ve e-posta ayarları da dahil | HTML · CSS · JavaScript · GSAP · PHP | [Ziyaret Et](https://www.promexturkey.com/) |
+| **[promex-turkey-website](https://github.com/semanurcevirme/promex-turkey-website)** | Toplantı, kongre ve etkinlik (DMC) firması için sıfırdan tasarladığım ve kodladığım iki dilli (TR/EN) kurumsal web sitesi. Hizmet sayfaları, kaydırmaya duyarlı animasyonlar, mobil uyumlu arayüz, SSS ve teklif formu. Form, SMTP üzerinden e-posta gönderen PHP ile çalışıyor; yayına alma, DNS ve e-posta ayarları da dahil | HTML · CSS · JavaScript · GSAP · PHP | [Ziyaret Et](https://www.promexturkey.com/) |
 | **[greenmirror](https://github.com/semanurcevirme/greenmirror)** | Kozmetik markaları için sürdürülebilirlik karar destek sistemi. 20 marka, 4 ağırlıklı kriter, 6 grafik. UI wireframe'den prototipe kadar uçtan uca kendi Figma tasarımım | PHP · MySQL · Chart.js · Figma (UX/UI) | [Figma Demo](https://www.figma.com/proto/3dKojWMBJN0DOV6xI39NNQ/VeriCos?node-id=555-241&p=f&t=jFx5hCnQ51oxccyg-0&scaling=min-zoom&content-scaling=fixed&page-id=381%3A2) |
 | **[vericos](https://github.com/semanurcevirme/vericos)** | Kişisel portfolyo sitesi. Arayüz tasarımı ve kodlaması baştan sona bana ait | HTML · CSS · JavaScript · Figma (UX/UI) | [Ziyaret Et](https://vericos.netlify.app/) |
 | **[cosmetics-market-analysis](https://github.com/semanurcevirme/cosmetics-market-analysis)** | İnteraktif ürün performans dashboard'u | Python · Streamlit · Pandas | [Ziyaret Et](https://cosmetics-market-analysis.streamlit.app/) |
@@ -84,7 +84,7 @@ Bilgi teknolojileri ve dijital dönüşüm alanında kariyer inşa ediyorum. Far
 ## 🎓 Eğitim
 
 **Ankara Medipol Üniversitesi** — Yönetim Bilişim Sistemleri (Lisans)
-2022 – 2026 · GANO: 3.14 · Mezuniyet: Temmuz 2026
+2022 – 2026 · GANO: 3.20 · Mezuniyet: Temmuz 2026
 
 ---
 
